@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development Essentials Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <h1>My Web Dev Essentials Project</h1>
+  </header>
+
+  <!-- Navigation Section -->
+  <nav>
+    <ul>
+      <li><a href="#lists">Lists</a></li>
+      <li><a href="#table">Table</a></li>
+      <li><a href="#image">Image</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Section -->
+  <main>
+    <section id="image">
+      <h2>Image with Alt Text</h2>
+      <img src="assets/flower.jpg" alt="Beautiful Flower" width="300">
+
+      <h3>Image Map Example</h3>
+      <img src="assets/flower.jpg" alt="Clickable Flower" usemap="#flowermap" width="300">
+      <map name="flowermap">
+        <area shape="rect" coords="0,0,150,150" href="https://www.wikipedia.org" alt="Wikipedia">
+        <area shape="rect" coords="150,0,300,150" href="https://www.google.com" alt="Google">
+      </map>
+    </section>
+
+    <section id="lists">
+      <h2>HTML Lists</h2>
+      <h3>Ordered List</h3>
+      <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ol>
+
+      <h3>Unordered List</h3>
+      <ul>
+        <li>Pen</li>
+        <li>Pencil</li>
+        <li>Eraser</li>
+      </ul>
+    </section>
+
+    <section id="table">
+      <h2>Table Example</h2>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Email</th>
+        </tr>
+        <tr>
+          <td>Alice</td>
+          <td>22</td>
+          <td>alice@mail.com</td>
+        </tr>
+        <tr>
+          <td>Bob</td>
+          <td>25</td>
+          <td>bob@mail.com</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="css-demo">
+      <h2>Inline CSS Example</h2>
+      <div style="background-color: green; color: white; padding: 10px;">
+        This div uses inline CSS with green background, white text, and 10px padding.
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Web Dev Demo Project</p>
+  </footer>
+
+</body>
+</html>
